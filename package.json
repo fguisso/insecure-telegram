@@ -1,0 +1,14 @@
+{
+  "name": "telegram-insecure",
+  "version": "1.0.0",
+  "description": "A simple telegram bot made with pure node/javascript to demostrate how insecure deserialization works",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "insecure"
+  ],
+  "author": "fguisso",
+  "license": "MIT"
+}
